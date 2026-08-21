@@ -1,7 +1,7 @@
-# 720clear: Solving the Unbounded Delegation Problem in Off-Chain Signed Messages
+# 712clear: Solving the Unbounded Delegation Problem in Off-Chain Signed Messages
 
 Author: mab.xyz
-Reference url: https://github.com/mab-xyz/720clear
+Reference url: https://github.com/mab-xyz/712clear
 
 ## The Problem
 
